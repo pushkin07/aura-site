@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA Beauty & Wellness | Rīga</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo">AURA</a>
+                <ul class="nav-menu">
+                    <li><a href="#about" class="nav-link" data-key="nav_about">О нас</a></li>
+                    <li><a href="#services" class="nav-link" data-key="nav_services">Услуги</a></li>
+                    <li><a href="#prices" class="nav-link" data-key="nav_prices">Прайс</a></li>
+                    <li><a href="#masters" class="nav-link" data-key="nav_masters">Мастера</a></li>
+                    <li><a href="#contacts" class="nav-link" data-key="nav_contacts">Контакты</a></li>
+                    <div class="lang-switcher">
+                        <button class="lang-btn active" data-lang="ru">RU</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                </ul>
+                <div class="burger" aria-label="Открыть меню" role="button" tabindex="0">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p data-key="hero_sub">BEAUTY & WELLNESS STUDIO RIGA</p>
+            <h1 data-key="hero_title">Искусство создания вашего идеального образа</h1>
+            <a href="#contacts" class="btn" data-key="hero_btn">Записаться онлайн</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1000" alt="Интерьер AURA">
+                </div>
+                <div class="about-text">
+                    <div class="section-title section-title-left">
+                        <h2 data-key="about_title">Философия красоты</h2>
+                        <div class="divider divider-left"></div>
+                    </div>
+                    <p data-key="about_p1">В AURA мы создали пространство, где время замедляется. Наш салон в тихом центре Риги — это оазис для тех, кто ценит исключительное качество и персональный подход.</p>
+                    <p data-key="about_p2">Мы объединили передовые технологии косметологии с классическими ритуалами красоты, чтобы каждый ваш визит становился особенным событием.</p>
+                    <a href="#services" class="btn btn-outline" data-key="about_btn">Наши услуги</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services services-zero-padding">
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-card-bg" style="background-image: url('https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=800')"></div>
+                <div class="service-card-overlay"></div>
+                <div class="service-content">
+                    <h3 data-key="serv_hair_t">Волосы</h3>
+                    <p data-key="serv_hair_d">Авторские окрашивания и уходы от топ-стилистов Европы.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-card-bg" style="background-image: url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&q=80&w=800')"></div>
+                <div class="service-card-overlay"></div>
+                <div class="service-content">
+                    <h3 data-key="serv_nail_t">Ногти</h3>
+                    <p data-key="serv_nail_d">Эстетика до кончиков пальцев: безупречный маникюр и педикюр.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-card-bg" style="background-image: url('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=800')"></div>
+                <div class="service-card-overlay"></div>
+                <div class="service-content">
+                    <h3 data-key="serv_face_t">Лицо</h3>
+                    <p data-key="serv_face_d">Инновационная косметология для здоровья и сияния вашей кожи.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-card-bg" style="background-image: url('https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&q=80&w=800')"></div>
+                <div class="service-card-overlay"></div>
+                <div class="service-content">
+                    <h3 data-key="serv_eye_t">Взгляд</h3>
+                    <p data-key="serv_eye_d">Архитектура бровей и ламинирование ресниц для выразительного образа.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="prices" class="prices">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-key="price_title">Меню услуг</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="price-tabs">
+                <button class="price-tab active" data-category="hair" data-key="tab_hair">Style</button>
+                <button class="price-tab" data-category="nails" data-key="tab_nails">Nails</button>
+                <button class="price-tab" data-category="cosm" data-key="tab_cosm">Cosmetology</button>
+            </div>
+
+            <div id="hair" class="price-table active">
+                <div class="price-item"><span class="price-name" data-key="p_h1">Женская стрижка</span><div class="price-dots"></div><span class="price-val">50 - 75 €</span></div>
+                <div class="price-item"><span class="price-name" data-key="p_h3">Окрашивание в один тон</span><div class="price-dots"></div><span class="price-val">от 80 €</span></div>
+                <div class="price-item"><span class="price-name" data-key="p_h4">Сложное окрашивание (Airtouch)</span><div class="price-dots"></div><span class="price-val">от 150 €</span></div>
+                <div class="price-item"><span class="price-name" data-key="p_h5">Уход K18 Platinum</span><div class="price-dots"></div><span class="price-val">45 €</span></div>
+            </div>
+
+            <div id="nails" class="price-table">
+                <div class="price-item"><span class="price-name" data-key="p_n1">Маникюр с покрытием Gelish</span><div class="price-dots"></div><span class="price-val">45 €</span></div>
+                <div class="price-item"><span class="price-name" data-key="p_n2">Аппаратный педикюр</span><div class="price-dots"></div><span class="price-val">60 €</span></div>
+                <div class="price-item"><span class="price-name" data-key="p_n3">SPA-уход для рук</span><div class="price-dots"></div><span class="price-val">25 €</span></div>
+            </div>
+
+            <div id="cosm" class="price-table">
+                <div class="price-item"><span class="price-name" data-key="p_c1">HydraFacial Глубокое очищение</span><div class="price-dots"></div><span class="price-val">90 €</span></div>
+                <div class="price-item"><span class="price-name" data-key="p_c3">Скульптурный массаж лица</span><div class="price-dots"></div><span class="price-val">55 €</span></div>
+                <div class="price-item"><span class="price-name" data-key="p_c4">Архитектура бровей</span><div class="price-dots"></div><span class="price-val">30 €</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="masters" class="masters">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-key="mast_title">Наши эксперты</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="masters-grid">
+                <div class="master-card">
+                    <div class="master-img">
+                        <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&q=80&w=400" alt="Елена">
+                    </div>
+                    <h3 data-key="m1_name">Елена Смирнова</h3>
+                    <p data-key="m1_pos">Арт-директор / Топ-стилист</p>
+                </div>
+                <div class="master-card">
+                    <div class="master-img">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=400" alt="Анна">
+                    </div>
+                    <h3 data-key="m2_name">Анна Берзиня</h3>
+                    <p data-key="m2_pos">Nail-эстетист</p>
+                </div>
+                <div class="master-card">
+                    <div class="master-img">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" alt="Кристина">
+                    </div>
+                    <h3 data-key="m3_name">Кристина Озола</h3>
+                    <p data-key="m3_pos">Врач-косметолог</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-key="faq_title">Вопросы и ответы</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" data-key="faq_q1">Как забронировать время?</div>
+                    <div class="faq-answer" data-key="faq_a1">Вы можете воспользоваться онлайн-формой на сайте или позвонить нам напрямую. Мы рекомендуем бронировать время за 3-5 дней до визита.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" data-key="faq_q2">Есть ли у вас подарочные карты?</div>
+                    <div class="faq-answer" data-key="faq_a2">Да, у нас в продаже есть элегантные подарочные сертификаты на любую сумму или конкретную услугу.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" data-key="faq_q3">Можно ли прийти с питомцем?</div>
+                    <div class="faq-answer" data-key="faq_a3">Мы придерживаемся политики pet-friendly для небольших воспитанных собак.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo footer-logo">AURA</a>
+                    <p class="footer-desc" data-key="footer_desc">Ваш премиальный опыт красоты в Риге.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-key="c_addr_t">Адрес</h4>
+                    <p data-key="c_addr_v">Rīga, Elizabetes iela 15</p>
+                    <p>+371 20 000 000</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-key="c_hours_t">График</h4>
+                    <p data-key="c_hours_v">Пн — Сб: 09:00 - 20:00</p>
+                    <p>Вс: 10:00 - 18:00</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-key="c_social_t">Следите за нами</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+            <p class="copyright">© 2024 AURA BEAUTY & WELLNESS STUDIO RIGA. PRIVACY POLICY.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
